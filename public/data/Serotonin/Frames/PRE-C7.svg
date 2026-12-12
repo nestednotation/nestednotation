@@ -4,7 +4,7 @@
     <g transform="matrix(1,0,0,1,-24858,-35210)">
         <g id="PRE-C7" transform="matrix(1,0,0,1,24858,35210)">
             <rect x="0" y="0" width="2048" height="2732" style="fill:none;"/>
-			<a href="C7.svg">
+			<a href="C7-REFOCUS.svg">
             <g id="S">
                 <g id="bandsounder--votemagnet" class="bandsounder" sound="H-AND-PRE-C7" serif:id="bandsounder, votemagnet" transform="matrix(-1.09813,0,0,-1.09813,1578.56,2249.66)">
                     <g opacity="0.1">
@@ -95,16 +95,16 @@
                         <path d="M768,524.038L768,568" style="fill:none;stroke:black;stroke-width:10.42px;stroke-linecap:round;"/>
                     </g>
                 </g>
-                <g id="_9" sound="Mid-A" autoplay="false" serif:id="9" transform="matrix(-1.39762,2.4207,-2.45799,-1.41909,2589.3,-50.0857)">
+                <g id="_9" sound="Mid-A" volume="70" autoplay="false" serif:id="9" transform="matrix(-1.39762,2.4207,-2.45799,-1.41909,2589.3,-50.0857)">
                     <ellipse cx="766" cy="526.5" rx="33" ry="32.5" style="fill:rgb(187,129,0);stroke:white;stroke-width:8.52px;stroke-linecap:round;"/>
                 </g>
-                <g id="_52" sound="Low-F,Mid-F" autoplay="false" serif:id="5" transform="matrix(-1.39762,2.4207,-2.45799,-1.41909,3411.9,417.908)">
+                <g id="_52" sound="Low-F,Mid-F" volume="70,70" autoplay="false" serif:id="5" transform="matrix(-1.39762,2.4207,-2.45799,-1.41909,3411.9,417.908)">
                     <ellipse cx="766" cy="526.5" rx="33" ry="32.5" style="fill:rgb(187,129,0);stroke:white;stroke-width:8.52px;stroke-linecap:round;"/>
                 </g>
-                <g id="_4" sound="Mid-E" autoplay="false" serif:id="4" transform="matrix(-1.39762,2.4207,-2.45799,-1.41909,3610.11,216.565)">
+                <g id="_4" sound="Mid-E" volume="70" autoplay="false" serif:id="4" transform="matrix(-1.39762,2.4207,-2.45799,-1.41909,3610.11,216.565)">
                     <ellipse cx="766" cy="526.5" rx="33" ry="32.5" style="fill:rgb(187,129,0);stroke:white;stroke-width:8.52px;stroke-linecap:round;"/>
                 </g>
-                <g id="_0" sound="Mid-C" autoplay="false" serif:id="0" transform="matrix(-1.39762,2.4207,-2.45799,-1.41909,3138.34,-603.96)">
+                <g id="_0" sound="Mid-C" volume="70" autoplay="false" serif:id="0" transform="matrix(-1.39762,2.4207,-2.45799,-1.41909,3138.34,-603.96)">
                     <ellipse cx="766" cy="526.5" rx="33" ry="32.5" style="fill:rgb(187,129,0);stroke:white;stroke-width:8.52px;stroke-linecap:round;"/>
                 </g>
             </g>

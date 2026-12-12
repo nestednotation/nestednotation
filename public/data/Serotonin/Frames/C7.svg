@@ -48,7 +48,7 @@
                 </g>
                 <g id="Child-Rings" serif:id="Child Rings" transform="matrix(-1,0,0,-1,1265.16,1049.67)">
 					<a href="C7-REFOCUS.svg">
-                    <g id="_9" sound="Low-F,Mid-A,Mid-C,Mid-E" autoplay="false" serif:id="9" transform="matrix(0.250435,0,0,0.250435,840.076,-252.463)">
+                    <g id="_9" sound="Low-F,Mid-A,Mid-C,Mid-E" volume="70,70,70,70" autoplay="false" serif:id="9" transform="matrix(0.250435,0,0,0.250435,840.076,-252.463)">
                         <g id="Ring-and-Background" serif:id="Ring and Background" transform="matrix(1,0,0,1,50.3923,-72.3542)">
                             <g id="white-background" serif:id="white background" transform="matrix(-3.84294,0,0,-4.02215,13582.9,30283.5)">
                                 <ellipse cx="3348" cy="7256.93" rx="133" ry="127.074" style="fill:white;"/>
@@ -117,7 +117,7 @@
                     </g>
 					</a>
 					<a href="C7-TRANSIT-H.svg">
-                    <g id="_53" sound="Mid-B,Mid-F" autoplay="false" serif:id="5" transform="matrix(0.250435,0,0,0.250435,28.2889,-712.769)">
+                    <g id="_53" sound="Mid-B,Mid-F" volume="70,70" autoplay="false" serif:id="5" transform="matrix(0.250435,0,0,0.250435,28.2889,-712.769)">
                         <g id="Ring-and-Background1" serif:id="Ring and Background" transform="matrix(1,0,0,1,50.3923,-72.3542)">
                             <g id="white-background1" serif:id="white background" transform="matrix(-3.84294,0,0,-4.02215,13582.9,30283.5)">
                                 <ellipse cx="3348" cy="7256.93" rx="133" ry="127.074" style="fill:white;"/>
@@ -179,7 +179,7 @@
                     </g>
 					</a>
 					<a href="C7-TRANSIT-C6.svg">
-                    <g id="_41" sound="Low-C,Mid-G,Mid-E,Mid-A" autoplay="false" serif:id="4" transform="matrix(0.250435,0,0,0.250435,-164.235,-515.994)">
+                    <g id="_41" sound="Low-C,Mid-G,Mid-E,Mid-A" volume="70,70,70,70" autoplay="false" serif:id="4" transform="matrix(0.250435,0,0,0.250435,-164.235,-515.994)">
                         <g id="Ring-and-Background2" serif:id="Ring and Background" transform="matrix(1,0,0,1,50.3923,-72.3542)">
                             <g id="white-background2" serif:id="white background" transform="matrix(-3.84294,0,0,-4.02215,13582.9,30283.5)">
                                 <ellipse cx="3348" cy="7256.93" rx="133" ry="127.074" style="fill:white;"/>
@@ -250,7 +250,7 @@
                     </g>
 					</a>
 					<a href="C7-TRANSIT-C8.svg">
-                    <g id="_02" sound="Low-E,Mid-B,Mid-D,Mid-G" autoplay="false" serif:id="0" transform="matrix(0.250435,0,0,0.250435,303.035,286.599)">
+                    <g id="_02" sound="Low-E,Mid-B,Mid-D,Mid-G" volume="70,70,70,70" autoplay="false" serif:id="0" transform="matrix(0.250435,0,0,0.250435,303.035,286.599)">
                         <g id="Ring-and-Background3" serif:id="Ring and Background" transform="matrix(1,0,0,1,50.3923,-72.3542)">
                             <g id="white-background3" serif:id="white background" transform="matrix(-3.84294,0,0,-4.02215,13582.9,30283.5)">
                                 <ellipse cx="3348" cy="7256.93" rx="133" ry="127.074" style="fill:white;"/>
@@ -1628,6 +1628,7 @@
                     </g>
                 </g>
             </g>
+            <a href="MAP.svg">
             <g id="_5-HT" serif:id="5-HT">
                 <g transform="matrix(1.16128,0,0,1.16128,1454.14,-20.7364)">
                     <g id="map-group" serif:id="map group">
@@ -1664,6 +1665,7 @@
                     </g>
                 </g>
             </g>
+            </a>
             <g id="Bandsounder-1" sound="C7 Phrase 1 bandsounder" serif:id="Bandsounder 1" transform="matrix(0.801697,0,0,1.29832,-15836.7,-22498.7)">
                 <path d="M20798,18785.7L20798,19008.3C20798,19034.6 20763.4,19056 20720.8,19056L19932.2,19056C19889.6,19056 19855,19034.6 19855,19008.3L19855,18785.7C19855,18759.4 19889.6,18738 19932.2,18738L20720.8,18738C20763.4,18738 20798,18759.4 20798,18785.7Z" style="fill:rgb(187,129,0);fill-opacity:0.1;stroke:black;stroke-opacity:0.1;stroke-width:1.93px;stroke-linecap:round;"/>
             </g>

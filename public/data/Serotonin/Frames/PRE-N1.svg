@@ -4,7 +4,7 @@
     <g transform="matrix(1,0,0,1,-35937,-47464)">
         <g id="PRE-N1" transform="matrix(1,0,0,1,35937,47464)">
             <rect x="0" y="0" width="2048" height="2732" style="fill:none;"/>
-			<a href="N1.svg">
+			<a href="N1-REFOCUS.svg">
             <g id="S">
                 <g id="Meta-Ring-and-Background" serif:id="Meta-Ring and Background" transform="matrix(-1.09813,0,0,-1.09813,1578.56,2249.66)">
                     <g id="bandsounder--votemagnet" class="votemagnet" sound="PRE-N1" serif:id="bandsounder, votemagnet" transform="matrix(0.545852,-0.945443,0.9537,0.550619,-641.299,1170.26)">
@@ -93,16 +93,16 @@
                         <path d="M768,524.038L768,568" style="fill:none;stroke:black;stroke-width:10.42px;stroke-linecap:round;"/>
                     </g>
                 </g>
-                <g id="_8" serif:id="8" sound="Mid-Ab" autoplay="false" transform="matrix(-1.39762,2.4207,-2.45799,-1.41909,2664.62,218.751)">
+                <g id="_8" serif:id="8" sound="Mid-Ab" volume="70" autoplay="false" transform="matrix(-1.39762,2.4207,-2.45799,-1.41909,2664.62,218.751)">
                     <ellipse cx="766" cy="526.5" rx="33" ry="32.5" style="fill:rgb(255,176,46);stroke:white;stroke-width:8.52px;stroke-linecap:round;"/>
                 </g>
-                <g id="_52" serif:id="5" sound="Mid-F,Low-F" autoplay="false" transform="matrix(-1.39762,2.4207,-2.45799,-1.41909,3411.9,417.908)">
+                <g id="_52" serif:id="5" sound="Mid-F,Low-F" volume="70,70" autoplay="false" transform="matrix(-1.39762,2.4207,-2.45799,-1.41909,3411.9,417.908)">
                     <ellipse cx="766" cy="526.5" rx="33" ry="32.5" style="fill:rgb(255,176,46);stroke:white;stroke-width:8.52px;stroke-linecap:round;"/>
                 </g>
-                <g id="_4" serif:id="4" sound="Mid-E" autoplay="false" transform="matrix(-1.39762,2.4207,-2.45799,-1.41909,3610.11,216.565)">
+                <g id="_4" serif:id="4" sound="Mid-E" volume="70" autoplay="false" transform="matrix(-1.39762,2.4207,-2.45799,-1.41909,3610.11,216.565)">
                     <ellipse cx="766" cy="526.5" rx="33" ry="32.5" style="fill:rgb(255,176,46);stroke:white;stroke-width:8.52px;stroke-linecap:round;"/>
                 </g>
-                <g id="_0" serif:id="0" sound="Mid-C" autoplay="false" transform="matrix(-1.39762,2.4207,-2.45799,-1.41909,3138.34,-603.96)">
+                <g id="_0" serif:id="0" sound="Mid-C" volume="70" autoplay="false" transform="matrix(-1.39762,2.4207,-2.45799,-1.41909,3138.34,-603.96)">
                     <ellipse cx="766" cy="526.5" rx="33" ry="32.5" style="fill:rgb(255,176,46);stroke:white;stroke-width:8.52px;stroke-linecap:round;"/>
                 </g>
             </g>

@@ -95,16 +95,16 @@
                         <path d="M768,524.038L768,568" style="fill:none;stroke:black;stroke-width:10.42px;stroke-linecap:round;"/>
                     </g>
                 </g>
-                <g id="_102" sound="Low-Bb" autoplay="false" serif:id="10" transform="matrix(-1.39762,2.4207,-2.45799,-1.41909,2667.89,-328.094)">
+                <g id="_102" sound="Low-Bb" volume="70" autoplay="false" serif:id="10" transform="matrix(-1.39762,2.4207,-2.45799,-1.41909,2667.89,-328.094)">
                     <ellipse cx="766" cy="526.5" rx="33" ry="32.5" style="fill:rgb(119,9,115);stroke:white;stroke-width:8.52px;stroke-linecap:round;"/>
                 </g>
-                <g id="_5" ssound="Mid-F" autoplay="false" serif:id="5" transform="matrix(-1.39762,2.4207,-2.45799,-1.41909,3411.9,417.908)">
+                <g id="_5" sound="Mid-F" volume="70" autoplay="false" serif:id="5" transform="matrix(-1.39762,2.4207,-2.45799,-1.41909,3411.9,417.908)">
                     <ellipse cx="766" cy="526.5" rx="33" ry="32.5" style="fill:rgb(119,9,115);stroke:white;stroke-width:8.52px;stroke-linecap:round;"/>
                 </g>
-                <g id="_2" sound="Mid-D" autoplay="false" serif:id="2" transform="matrix(-1.39762,2.4207,-2.45799,-1.41909,3610.1,-328.083)">
+                <g id="_2" sound="Mid-D" volume="70" autoplay="false" serif:id="2" transform="matrix(-1.39762,2.4207,-2.45799,-1.41909,3610.1,-328.083)">
                     <ellipse cx="766" cy="526.5" rx="33" ry="32.5" style="fill:rgb(119,9,115);stroke:white;stroke-width:8.52px;stroke-linecap:round;"/>
                 </g>
-                <g id="_0" sound="Mid-C" autoplay="false" serif:id="0" transform="matrix(-1.39762,2.4207,-2.45799,-1.41909,3138.34,-603.96)">
+                <g id="_0" sound="Mid-C" volume="70" autoplay="false" serif:id="0" transform="matrix(-1.39762,2.4207,-2.45799,-1.41909,3138.34,-603.96)">
                     <ellipse cx="766" cy="526.5" rx="33" ry="32.5" style="fill:rgb(119,9,115);stroke:white;stroke-width:8.52px;stroke-linecap:round;"/>
                 </g>
             </g>
@@ -930,6 +930,7 @@
                     </g>
                 </g>
             </g>
+            <a href="MAP.svg">
             <g id="_5-HT" serif:id="5-HT">
                 <g transform="matrix(1.16128,0,0,1.16128,1454.14,-20.7364)">
                     <g id="map-group" serif:id="map group">
@@ -966,6 +967,7 @@
                     </g>
                 </g>
             </g>
+            </a>
             <g id="C9-bandsounder-1" sound="C9 Phrase 1 bandsounder" autoplay="false" serif:id="C9 bandsounder 1" transform="matrix(1.57264,0,0,0.732704,-31166.8,-11951.4)">
                 <path d="M20798,18785.7L20798,19008.3C20798,19034.6 20788,19056 20775.8,19056L19877.2,19056C19865,19056 19855,19034.6 19855,19008.3L19855,18785.7C19855,18759.4 19865,18738 19877.2,18738L20775.8,18738C20788,18738 20798,18759.4 20798,18785.7Z" style="fill:rgb(122,155,88);fill-opacity:0.1;stroke:black;stroke-opacity:0.1;stroke-width:1.7px;stroke-linecap:round;"/>
             </g>

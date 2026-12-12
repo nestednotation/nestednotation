@@ -48,7 +48,7 @@
                 </g>
                 <g id="Child-Rings" serif:id="Child Rings" transform="matrix(-1,0,0,-1,1265.16,1049.67)">
 					<a href="N-TRANSIT-O.svg">
-                    <g id="_10" sound="Low-Ab,Mid-C,Mid-Eb" autoplay="false" serif:id="10" transform="matrix(0.250435,0,0,0.250435,770.305,14.0483)">
+                    <g id="_10" sound="Low-Ab,Mid-C,Mid-Eb" volume="70,70,70" autoplay="false" serif:id="10" transform="matrix(0.250435,0,0,0.250435,770.305,14.0483)">
                         <g id="Ring-and-Background" serif:id="Ring and Background" transform="matrix(1,0,0,1,50.3923,-72.3542)">
                             <g id="white-background" serif:id="white background" transform="matrix(-3.84294,0,0,-4.02215,13582.9,30283.5)">
                                 <ellipse cx="3348" cy="7256.93" rx="133" ry="127.074" style="fill:white;"/>
@@ -114,7 +114,7 @@
                     </g>
 					</a>
 					<a href="N-TRANSIT-H.svg">
-                    <g id="_83" sound="Mid-F,Mid-Eb" autoplay="false" serif:id="8" transform="matrix(0.250435,0,0,0.250435,774.503,-517.22)">
+                    <g id="_83" sound="Mid-F,Mid-Eb" volume="70,70" autoplay="false" serif:id="8" transform="matrix(0.250435,0,0,0.250435,774.503,-517.22)">
                         <g id="Ring-and-Background1" serif:id="Ring and Background" transform="matrix(1,0,0,1,50.3923,-72.3542)">
                             <g id="white-background1" serif:id="white background" transform="matrix(-3.84294,0,0,-4.02215,13582.9,30283.5)">
                                 <ellipse cx="3348" cy="7256.93" rx="133" ry="127.074" style="fill:white;"/>
@@ -174,7 +174,7 @@
                     </g>
 					</a>
 					<a href="N-TRANSIT-FIN.svg">
-                    <g id="_7" sound="Low-Ab,Mid-Ab" autoplay="false" serif:id="7" transform="matrix(0.250435,0,0,0.250435,575.567,-714.769)">
+                    <g id="_7" sound="Low-Ab,Mid-Ab" volume="70,70" autoplay="false" serif:id="7" transform="matrix(0.250435,0,0,0.250435,575.567,-714.769)">
                         <g id="Ring-and-Background2" serif:id="Ring and Background" transform="matrix(1,0,0,1,50.3923,-72.3542)">
                             <g id="white-background2" serif:id="white background" transform="matrix(-3.84294,0,0,-4.02215,13582.9,30283.5)">
                                 <ellipse cx="3348" cy="7256.93" rx="133" ry="127.074" style="fill:white;"/>
@@ -234,7 +234,7 @@
                     </g>
 					</a>
 					<a href="N-REFOCUS.svg">
-                    <g id="_32" sound="Low-Ab,Mid-C,Mid-Eb,Mid-G,Mid-Bb" autoplay="false" serif:id="3" transform="matrix(0.250435,0,0,0.250435,-235.006,-252.463)">
+                    <g id="_32" sound="Low-Ab,Mid-C,Mid-Eb,Mid-G,Mid-Bb" volume="70,70,70,70,70" autoplay="false" serif:id="3" transform="matrix(0.250435,0,0,0.250435,-235.006,-252.463)">
                         <g id="Ring-and-Background3" serif:id="Ring and Background" transform="matrix(1,0,0,1,50.3923,-72.3542)">
                             <g id="white-background3" serif:id="white background" transform="matrix(-3.84294,0,0,-4.02215,13582.9,30283.5)">
                                 <ellipse cx="3348" cy="7256.93" rx="133" ry="127.074" style="fill:white;"/>
@@ -306,7 +306,7 @@
                     </g>
 					</a>
 					<a href="N-TRANSIT-CAlpha.svg">
-                    <g id="_02" sound="Low-Db,Mid-Eb,Mid-F,Mid-Ab,Mid-Bb" autoplay="false" serif:id="0" transform="matrix(0.250435,0,0,0.250435,303.035,286.599)">
+                    <g id="_02" sound="Low-Db,Mid-Eb,Mid-F,Mid-Ab,Mid-Bb" volume="70,70,70,70,70" autoplay="false" serif:id="0" transform="matrix(0.250435,0,0,0.250435,303.035,286.599)">
                         <g id="Ring-and-Background4" serif:id="Ring and Background" transform="matrix(1,0,0,1,50.3923,-72.3542)">
                             <g id="white-background4" serif:id="white background" transform="matrix(-3.84294,0,0,-4.02215,13582.9,30283.5)">
                                 <ellipse cx="3348" cy="7256.93" rx="133" ry="127.074" style="fill:white;"/>
@@ -1583,6 +1583,7 @@
                     </g>
                 </g>
             </g>
+            <a href="MAP.svg">
             <g id="_5-HT" serif:id="5-HT">
                 <g transform="matrix(1.16128,0,0,1.16128,1454.14,-20.7364)">
                     <g id="map-group" serif:id="map group">
@@ -1619,6 +1620,7 @@
                     </g>
                 </g>
             </g>
+            </a>
             <g id="bandsounder-5" sound="N Phrase 5 bandsounder" autoplay="false" loop="false" serif:id="bandsounder 5" transform="matrix(0.447508,0,0,0.606918,-8085.27,-8892.43)">
                 <path d="M20798,18760.3L20798,19033.7C20798,19046 20784.5,19056 20767.8,19056L19885.2,19056C19868.5,19056 19855,19046 19855,19033.7L19855,18760.3C19855,18748 19868.5,18738 19885.2,18738L20767.8,18738C20784.5,18738 20798,18748 20798,18760.3Z" style="fill:rgb(0,62,164);fill-opacity:0.07;stroke:black;stroke-opacity:0.07;stroke-width:3.91px;stroke-linecap:round;"/>
             </g>
