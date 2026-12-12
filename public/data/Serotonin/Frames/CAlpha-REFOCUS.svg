@@ -1868,7 +1868,7 @@
             <g id="bandsounder-2" sound="CAlpha Phrase 2 bandsounder" autoplay="false" serif:id="bandsounder 2" transform="matrix(2.00885,0,0,1.2327,-39806.6,-21095.4)">
                 <path d="M20798,18760.3L20798,19033.7C20798,19046 20791.9,19056 20784.3,19056L19868.7,19056C19861.1,19056 19855,19046 19855,19033.7L19855,18760.3C19855,18748 19861.1,18738 19868.7,18738L20784.3,18738C20791.9,18738 20798,18748 20798,18760.3Z" style="fill:rgb(119,9,115);fill-opacity:0.07;stroke:black;stroke-opacity:0.07;stroke-width:1.25px;stroke-linecap:round;"/>
             </g>
-            <g id="bandsounder-1" sound="CAlpha Phrase 1 bandsounder" autoplay="false" serif:id="bandsounder 1" transform="matrix(0.926889,0,0,0.46573,-18282.4,-6928.94)">
+            <g id="bandsounder-1" sound="CAlpha Phrase 1 bandsounder" serif:id="bandsounder 1" transform="matrix(0.926889,0,0,0.46573,-18282.4,-6928.94)">
                 <path d="M20798,18760.3L20798,19033.7C20798,19046 20793,19056 20786.8,19056L19866.2,19056C19860,19056 19855,19046 19855,19033.7L19855,18760.3C19855,18748 19860,18738 19866.2,18738L20786.8,18738C20793,18738 20798,18748 20798,18760.3Z" style="fill:rgb(119,9,115);fill-opacity:0.07;stroke:black;stroke-opacity:0.07;stroke-width:2.84px;stroke-linecap:round;"/>
             </g>
             <g id="bandsounder-3" sound="CAlpha Phrase 3 bandsounder" autoplay="false" serif:id="bandsounder 3" transform="matrix(0.958643,0,0,0.619497,-18922.8,-9173.13)">
