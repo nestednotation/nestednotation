@@ -48,7 +48,7 @@
                 </g>
                 <g id="Child-Rings" serif:id="Child Rings" transform="matrix(-1,0,0,-1,1265.16,1049.67)">
 					<a href="C3-REFOCUS.svg">
-                    <g id="_7" sound="Low-C,Mid-E,Mid-F,Mid-G" autoplay="false" serif:id="7" transform="matrix(0.250435,0,0,0.250435,575.567,-714.769)">
+                    <g id="_7" sound="Low-C,Mid-E,Mid-F,Mid-G" volume="70,70,70,70" autoplay="false" serif:id="7" transform="matrix(0.250435,0,0,0.250435,575.567,-714.769)">
                         <g id="Ring-and-Background" serif:id="Ring and Background" transform="matrix(1,0,0,1,50.3923,-72.3542)">
                             <g id="white-background" serif:id="white background" transform="matrix(-3.84294,0,0,-4.02215,13582.9,30283.5)">
                                 <ellipse cx="3348" cy="7256.93" rx="133" ry="127.074" style="fill:white;"/>
@@ -114,7 +114,7 @@
                     </g>
 					</a>
 					<a href="C3-TRANSIT-C9.svg">
-                    <g id="_51" sound="Low-A,Mid-E,Mid-D,Mid-G" autoplay="false" serif:id="5" transform="matrix(0.250435,0,0,0.250435,28.2889,-712.769)">
+                    <g id="_51" sound="Low-A,Mid-E,Mid-D,Mid-G" volume="70,70,70,70" autoplay="false" serif:id="5" transform="matrix(0.250435,0,0,0.250435,28.2889,-712.769)">
                         <g id="Ring-and-Background1" serif:id="Ring and Background" transform="matrix(1,0,0,1,50.3923,-72.3542)">
                             <g id="white-background1" serif:id="white background" transform="matrix(-3.84294,0,0,-4.02215,13582.9,30283.5)">
                                 <ellipse cx="3348" cy="7256.93" rx="133" ry="127.074" style="fill:white;"/>
@@ -183,7 +183,7 @@
                     </g>
 					</a>
 					<a href="C3-TRANSIT-C2.svg">
-                    <g id="_42" sound="Low-Gb,Mid-E,Mid-C,Mid-A" autoplay="false" serif:id="4" transform="matrix(0.250435,0,0,0.250435,-164.235,-515.994)">
+                    <g id="_42" sound="Low-Gb,Mid-E,Mid-C,Mid-A" volume="70,70,70,70" autoplay="false" serif:id="4" transform="matrix(0.250435,0,0,0.250435,-164.235,-515.994)">
                         <g id="Ring-and-Background2" serif:id="Ring and Background" transform="matrix(1,0,0,1,50.3923,-72.3542)">
                             <g id="white-background2" serif:id="white background" transform="matrix(-3.84294,0,0,-4.02215,13582.9,30283.5)">
                                 <ellipse cx="3348" cy="7256.93" rx="133" ry="127.074" style="fill:white;"/>
@@ -252,7 +252,7 @@
                     </g>
 					</a>
 					<a href="C3-TRANSIT-CBeta.svg">
-                    <g id="_02" sound="Low-Gb,Mid-Eb,Mid-F,Mid-Db,Mid-Bb" autoplay="false" serif:id="0" transform="matrix(0.250435,0,0,0.250435,303.035,286.599)">
+                    <g id="_02" sound="Low-Gb,Mid-Eb,Mid-F,Mid-Db,Mid-Bb" volume="70,70,70,70,70" autoplay="false" serif:id="0" transform="matrix(0.250435,0,0,0.250435,303.035,286.599)">
                         <g id="Ring-and-Background3" serif:id="Ring and Background" transform="matrix(1,0,0,1,50.3923,-72.3542)">
                             <g id="white-background3" serif:id="white background" transform="matrix(-3.84294,0,0,-4.02215,13582.9,30283.5)">
                                 <ellipse cx="3348" cy="7256.93" rx="133" ry="127.074" style="fill:white;"/>
@@ -1839,6 +1839,7 @@
                     <path d="M20798,18781.1L20798,19012.9C20798,19036.7 20734.6,19056 20656.5,19056L19996.5,19056C19918.4,19056 19855,19036.7 19855,19012.9L19855,18781.1C19855,18757.3 19918.4,18738 19996.5,18738L20656.5,18738C20734.6,18738 20798,18757.3 20798,18781.1Z" style="fill:rgb(255,66,53);fill-opacity:0.1;stroke:black;stroke-opacity:0.1;stroke-width:2.49px;stroke-linecap:round;"/>
                 </g>
             </g>
+            <a href="MAP.svg">
             <g id="_5-HT" serif:id="5-HT">
                 <g transform="matrix(1.16128,0,0,1.16128,1454.14,-20.7364)">
                     <g id="_-map-group" serif:id=",map group">
@@ -1875,6 +1876,7 @@
                     </g>
                 </g>
             </g>
+            </a>
         </g>
     </g>
 </svg>

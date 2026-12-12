@@ -48,7 +48,7 @@
                 </g>
                 <g id="Child-Rings" serif:id="Child Rings" transform="matrix(-1,0,0,-1,1265.16,1049.67)">
 					<a href="C9-TRANSIT-C8.svg">
-                    <g id="_9" serif:id="9" transform="matrix(0.250435,0,0,0.250435,840.076,-252.463)">
+                    <g id="_9" sound="Low-E,Mid-B,Mid-G,Mid-D" volume="70,70,70,70" autoplay="false" serif:id="9" transform="matrix(0.250435,0,0,0.250435,840.076,-252.463)">
                         <g id="Ring-and-Background" serif:id="Ring and Background" transform="matrix(1,0,0,1,50.3923,-72.3542)">
                             <g id="white-background" serif:id="white background" transform="matrix(-3.84294,0,0,-4.02215,13582.9,30283.5)">
                                 <ellipse cx="3348" cy="7256.93" rx="133" ry="127.074" style="fill:white;"/>
@@ -96,16 +96,16 @@
                             </g>
                         </g>
                         <g id="Notes" transform="matrix(1,0,0,1,16.3923,-4.3923)">
-                            <g id="_11" sound="Mid-B" autoplay="false" serif:id="11" transform="matrix(1.07151,-1.85591,1.88446,1.08799,-851.373,2241.13)">
+                            <g id="_11" serif:id="11" transform="matrix(1.07151,-1.85591,1.88446,1.08799,-851.373,2241.13)">
                                 <ellipse cx="766" cy="526.5" rx="33" ry="32.5" style="fill:rgb(167,29,56);stroke:white;stroke-width:11.11px;stroke-linecap:round;"/>
                             </g>
-                            <g id="_7" sound="Mid-G" autoplay="false" serif:id="7" transform="matrix(1.07151,-1.85591,1.88446,1.08799,-855.471,1517.1)">
+                            <g id="_7" serif:id="7" transform="matrix(1.07151,-1.85591,1.88446,1.08799,-855.471,1517.1)">
                                 <ellipse cx="766" cy="526.5" rx="33" ry="32.5" style="fill:rgb(167,29,56);stroke:white;stroke-width:11.11px;stroke-linecap:round;"/>
                             </g>
-                            <g id="_4" sound="Low-E" autoplay="false" serif:id="4" transform="matrix(1.07151,-1.85591,1.88446,1.08799,-1423.87,1667.79)">
+                            <g id="_4" serif:id="4" transform="matrix(1.07151,-1.85591,1.88446,1.08799,-1423.87,1667.79)">
                                 <ellipse cx="766" cy="526.5" rx="33" ry="32.5" style="fill:rgb(167,29,56);stroke:white;stroke-width:11.11px;stroke-linecap:round;"/>
                             </g>
-                            <g id="_2" sound="Mid-D" autoplay="false" serif:id="2" transform="matrix(1.07151,-1.85591,1.88446,1.08799,-1423.86,2085.36)">
+                            <g id="_2" serif:id="2" transform="matrix(1.07151,-1.85591,1.88446,1.08799,-1423.86,2085.36)">
                                 <ellipse cx="766" cy="526.5" rx="33" ry="32.5" style="fill:rgb(167,29,56);stroke:white;stroke-width:11.11px;stroke-linecap:round;"/>
                             </g>
                         </g>
@@ -117,7 +117,7 @@
                     </g>
 					</a>
 					<a href="C9-TRANSIT-C3.svg">
-                    <g id="_71" serif:id="7" transform="matrix(0.250435,0,0,0.250435,575.567,-714.769)">
+                    <g id="_71" sound="Low-C,Mid-G,Mid-F,Mid-E" volume="70,70,70,70" autoplay="false" serif:id="7" transform="matrix(0.250435,0,0,0.250435,575.567,-714.769)">
                         <g id="Ring-and-Background1" serif:id="Ring and Background" transform="matrix(1,0,0,1,50.3923,-72.3542)">
                             <g id="white-background1" serif:id="white background" transform="matrix(-3.84294,0,0,-4.02215,13582.9,30283.5)">
                                 <ellipse cx="3348" cy="7256.93" rx="133" ry="127.074" style="fill:white;"/>
@@ -165,16 +165,16 @@
                             </g>
                         </g>
                         <g id="Notes1" serif:id="Notes" transform="matrix(1,0,0,1,16.3923,-4.3923)">
-                            <g id="_72" sound="Mid-A" autoplay="false" serif:id="7" transform="matrix(1.07151,-1.85591,1.88446,1.08799,-855.471,1517.1)">
+                            <g id="_72" serif:id="7" transform="matrix(1.07151,-1.85591,1.88446,1.08799,-855.471,1517.1)">
                                 <ellipse cx="766" cy="526.5" rx="33" ry="32.5" style="fill:rgb(255,66,53);stroke:white;stroke-width:11.11px;stroke-linecap:round;"/>
                             </g>
-                            <g id="_5" sound="Mid-F" autoplay="false" serif:id="5" transform="matrix(1.07151,-1.85591,1.88446,1.08799,-1271.91,1513.43)">
+                            <g id="_5" serif:id="5" transform="matrix(1.07151,-1.85591,1.88446,1.08799,-1271.91,1513.43)">
                                 <ellipse cx="766" cy="526.5" rx="33" ry="32.5" style="fill:rgb(255,66,53);stroke:white;stroke-width:11.11px;stroke-linecap:round;"/>
                             </g>
-                            <g id="_43" sound="Mid-E" autoplay="false" serif:id="4" transform="matrix(1.07151,-1.85591,1.88446,1.08799,-1423.87,1667.79)">
+                            <g id="_43" serif:id="4" transform="matrix(1.07151,-1.85591,1.88446,1.08799,-1423.87,1667.79)">
                                 <ellipse cx="766" cy="526.5" rx="33" ry="32.5" style="fill:rgb(255,66,53);stroke:white;stroke-width:11.11px;stroke-linecap:round;"/>
                             </g>
-                            <g id="_0" sound="Low-C" autoplay="false" serif:id="0" transform="matrix(1.07151,-1.85591,1.88446,1.08799,-1062.18,2296.87)">
+                            <g id="_0" serif:id="0" transform="matrix(1.07151,-1.85591,1.88446,1.08799,-1062.18,2296.87)">
                                 <ellipse cx="766" cy="526.5" rx="33" ry="32.5" style="fill:rgb(255,66,53);stroke:white;stroke-width:11.11px;stroke-linecap:round;"/>
                             </g>
                         </g>
@@ -186,7 +186,7 @@
                     </g>
 					</a>
 					<a href="C9-TRANSIT-C4.svg">
-                    <g id="_44" serif:id="4" transform="matrix(0.250435,0,0,0.250435,-164.235,-515.994)">
+                    <g id="_44" sound="Low-Bb,Mid-F,Mid-D,Mid-C" volume="70,70,70,70" autoplay="false" serif:id="4" transform="matrix(0.250435,0,0,0.250435,-164.235,-515.994)">
                         <g id="Ring-and-Background2" serif:id="Ring and Background" transform="matrix(1,0,0,1,50.3923,-72.3542)">
                             <g id="white-background2" serif:id="white background" transform="matrix(-3.84294,0,0,-4.02215,13582.9,30283.5)">
                                 <ellipse cx="3348" cy="7256.93" rx="133" ry="127.074" style="fill:white;"/>
@@ -234,16 +234,16 @@
                             </g>
                         </g>
                         <g id="Notes2" serif:id="Notes" transform="matrix(1,0,0,1,16.3923,-4.3923)">
-                            <g id="_10" sound="Low-Bb" autoplay="false" serif:id="10" transform="matrix(1.07151,-1.85591,1.88446,1.08799,-701.504,2085.37)">
+                            <g id="_10" serif:id="10" transform="matrix(1.07151,-1.85591,1.88446,1.08799,-701.504,2085.37)">
                                 <ellipse cx="766" cy="526.5" rx="33" ry="32.5" style="fill:rgb(119,9,115);stroke:white;stroke-width:11.11px;stroke-linecap:round;"/>
                             </g>
-                            <g id="_51" sound="Mid-F" autoplay="false" serif:id="5" transform="matrix(1.07151,-1.85591,1.88446,1.08799,-1271.91,1513.43)">
+                            <g id="_51" serif:id="5" transform="matrix(1.07151,-1.85591,1.88446,1.08799,-1271.91,1513.43)">
                                 <ellipse cx="766" cy="526.5" rx="33" ry="32.5" style="fill:rgb(119,9,115);stroke:white;stroke-width:11.11px;stroke-linecap:round;"/>
                             </g>
-                            <g id="_21" sound="Mid-D" autoplay="false" serif:id="2" transform="matrix(1.07151,-1.85591,1.88446,1.08799,-1423.86,2085.36)">
+                            <g id="_21" serif:id="2" transform="matrix(1.07151,-1.85591,1.88446,1.08799,-1423.86,2085.36)">
                                 <ellipse cx="766" cy="526.5" rx="33" ry="32.5" style="fill:rgb(119,9,115);stroke:white;stroke-width:11.11px;stroke-linecap:round;"/>
                             </g>
-                            <g id="_03" sound="Mid-C" autoplay="false" serif:id="0" transform="matrix(1.07151,-1.85591,1.88446,1.08799,-1062.18,2296.87)">
+                            <g id="_03" serif:id="0" transform="matrix(1.07151,-1.85591,1.88446,1.08799,-1062.18,2296.87)">
                                 <ellipse cx="766" cy="526.5" rx="33" ry="32.5" style="fill:rgb(119,9,115);stroke:white;stroke-width:11.11px;stroke-linecap:round;"/>
                             </g>
                         </g>
@@ -255,7 +255,7 @@
                     </g>
 					</a>
 					<a href="C9-REFOCUS.svg">
-                    <g id="_22" serif:id="2" transform="matrix(0.250435,0,0,0.250435,-165.444,13.8429)">
+                    <g id="_22" sound="Low-A,Mid-G,Mid-E,Mid-D" volume="70,70,70,70" autoplay="false" serif:id="2" transform="matrix(0.250435,0,0,0.250435,-165.444,13.8429)">
                         <g id="Ring-and-Background3" serif:id="Ring and Background" transform="matrix(1,0,0,1,50.3923,-72.3542)">
                             <g id="white-background3" serif:id="white background" transform="matrix(-3.84294,0,0,-4.02215,13582.9,30283.5)">
                                 <ellipse cx="3348" cy="7256.93" rx="133" ry="127.074" style="fill:white;"/>
@@ -303,16 +303,16 @@
                             </g>
                         </g>
                         <g id="Notes3" serif:id="Notes" transform="matrix(1,0,0,1,16.3923,-4.3923)">
-                            <g id="_91" sound="Low-A" autoplay="false" serif:id="9" transform="matrix(1.07151,-1.85591,1.88446,1.08799,-641.245,1872.23)">
+                            <g id="_91" serif:id="9" transform="matrix(1.07151,-1.85591,1.88446,1.08799,-641.245,1872.23)">
                                 <ellipse cx="766" cy="526.5" rx="33" ry="32.5" style="fill:rgb(122,155,88);stroke:white;stroke-width:11.11px;stroke-linecap:round;"/>
                             </g>
-                            <g id="_73" sound="Mid-G" autoplay="false" serif:id="7" transform="matrix(1.07151,-1.85591,1.88446,1.08799,-855.471,1517.1)">
+                            <g id="_73" serif:id="7" transform="matrix(1.07151,-1.85591,1.88446,1.08799,-855.471,1517.1)">
                                 <ellipse cx="766" cy="526.5" rx="33" ry="32.5" style="fill:rgb(122,155,88);stroke:white;stroke-width:11.11px;stroke-linecap:round;"/>
                             </g>
-                            <g id="_45" sound="Mid-E" autoplay="false" serif:id="4" transform="matrix(1.07151,-1.85591,1.88446,1.08799,-1423.87,1667.79)">
+                            <g id="_45" serif:id="4" transform="matrix(1.07151,-1.85591,1.88446,1.08799,-1423.87,1667.79)">
                                 <ellipse cx="766" cy="526.5" rx="33" ry="32.5" style="fill:rgb(122,155,88);stroke:white;stroke-width:11.11px;stroke-linecap:round;"/>
                             </g>
-                            <g id="_23" sound="Mid-D" autoplay="false" serif:id="2" transform="matrix(1.07151,-1.85591,1.88446,1.08799,-1423.86,2085.36)">
+                            <g id="_23" serif:id="2" transform="matrix(1.07151,-1.85591,1.88446,1.08799,-1423.86,2085.36)">
                                 <ellipse cx="766" cy="526.5" rx="33" ry="32.5" style="fill:rgb(122,155,88);stroke:white;stroke-width:11.11px;stroke-linecap:round;"/>
                             </g>
                         </g>
@@ -1256,6 +1256,7 @@
                     </g>
                 </g>
             </g>
+            <a href="MAP.svg">
             <g id="_5-HT" serif:id="5-HT">
                 <g transform="matrix(1.16128,0,0,1.16128,1454.14,-20.7364)">
                     <g id="map-group" serif:id="map group">
@@ -1292,6 +1293,7 @@
                     </g>
                 </g>
             </g>
+            </a>
             <g id="C9-bandsounder-1" sound="C9 Phrase 1 bandsounder" serif:id="C9 bandsounder 1" transform="matrix(1.57264,0,0,0.732704,-31166.8,-11951.4)">
                 <path d="M20798,18785.7L20798,19008.3C20798,19034.6 20788,19056 20775.8,19056L19877.2,19056C19865,19056 19855,19034.6 19855,19008.3L19855,18785.7C19855,18759.4 19865,18738 19877.2,18738L20775.8,18738C20788,18738 20798,18759.4 20798,18785.7Z" style="fill:rgb(122,155,88);fill-opacity:0.1;stroke:black;stroke-opacity:0.1;stroke-width:1.7px;stroke-linecap:round;"/>
             </g>

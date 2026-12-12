@@ -88,10 +88,10 @@
                         <path d="M768,524.038L768,568" style="fill:none;stroke:black;stroke-width:10.42px;stroke-linecap:round;"/>
                     </g>
                 </g>
-                <g id="_1" serif:id="1" sound="Mid-Db" autoplay="false" transform="matrix(-1.39762,2.4207,-2.45799,-1.41909,3409.13,-524.65)">
+                <g id="_1" serif:id="1" sound="Mid-Db" volume="70" autoplay="false" transform="matrix(-1.39762,2.4207,-2.45799,-1.41909,3409.13,-524.65)">
                     <ellipse cx="766" cy="526.5" rx="33" ry="32.5" style="fill:rgb(33,132,215);stroke:white;stroke-width:8.52px;stroke-linecap:round;"/>
                 </g>
-                <g id="_0" serif:id="0" sound="Mid-C" autoplay="false" transform="matrix(-1.39762,2.4207,-2.45799,-1.41909,3138.34,-603.96)">
+                <g id="_0" serif:id="0" sound="Mid-C" volume="70" autoplay="false" transform="matrix(-1.39762,2.4207,-2.45799,-1.41909,3138.34,-603.96)">
                     <ellipse cx="766" cy="526.5" rx="33" ry="32.5" style="fill:rgb(33,132,215);stroke:white;stroke-width:8.52px;stroke-linecap:round;"/>
                 </g>
             </g>

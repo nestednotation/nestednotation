@@ -90,10 +90,10 @@
                         <path d="M768,524.038L768,568" style="fill:none;stroke:black;stroke-width:10.42px;stroke-linecap:round;"/>
                     </g>
                 </g>
-                <g id="_11" sound="Mid-B" autoplay="false" serif:id="11" transform="matrix(-1.39762,2.4207,-2.45799,-1.41909,2863.38,-531.256)">
+                <g id="_11" sound="Mid-B" volume="70" autoplay="false" serif:id="11" transform="matrix(-1.39762,2.4207,-2.45799,-1.41909,2863.38,-531.256)">
                     <ellipse cx="766" cy="526.5" rx="33" ry="32.5" style="fill:rgb(24,157,222);stroke:white;stroke-width:8.52px;stroke-linecap:round;"/>
                 </g>
-                <g id="_4" sound="Mid-E" autoplay="false" serif:id="4" transform="matrix(-1.39762,2.4207,-2.45799,-1.41909,3610.11,216.565)">
+                <g id="_4" sound="Mid-E" volume="70" autoplay="false" serif:id="4" transform="matrix(-1.39762,2.4207,-2.45799,-1.41909,3610.11,216.565)">
                     <ellipse cx="766" cy="526.5" rx="33" ry="32.5" style="fill:rgb(24,157,222);stroke:white;stroke-width:8.52px;stroke-linecap:round;"/>
                 </g>
             </g>

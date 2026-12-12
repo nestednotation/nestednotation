@@ -88,13 +88,13 @@
                         <path d="M768,524.038L768,568" style="fill:none;stroke:black;stroke-width:10.42px;stroke-linecap:round;"/>
                     </g>
                 </g>
-                <g id="_9" sound="Low-A,Mid-A" autoplay="false" serif:id="9" transform="matrix(-1.39762,2.4207,-2.45799,-1.41909,2589.3,-50.0857)">
+                <g id="_9" sound="Low-A,Mid-A" volume="70,70" autoplay="false" serif:id="9" transform="matrix(-1.39762,2.4207,-2.45799,-1.41909,2589.3,-50.0857)">
                     <ellipse cx="766" cy="526.5" rx="33" ry="32.5" style="fill:rgb(19,113,111);stroke:white;stroke-width:8.52px;stroke-linecap:round;"/>
                 </g>
-                <g id="_7" sound="Mid-G" autoplay="false" serif:id="7" transform="matrix(-1.39762,2.4207,-2.45799,-1.41909,2868.72,413.119)">
+                <g id="_7" sound="Mid-G" volume="70" autoplay="false" serif:id="7" transform="matrix(-1.39762,2.4207,-2.45799,-1.41909,2868.72,413.119)">
                     <ellipse cx="766" cy="526.5" rx="33" ry="32.5" style="fill:rgb(19,113,111);stroke:white;stroke-width:8.52px;stroke-linecap:round;"/>
                 </g>
-                <g id="_6" sound="High-Gb" autoplay="false" serif:id="6" transform="matrix(-1.39762,2.4207,-2.45799,-1.41909,3138.34,490.848)">
+                <g id="_6" sound="High-Gb" volume="70" autoplay="false" serif:id="6" transform="matrix(-1.39762,2.4207,-2.45799,-1.41909,3138.34,490.848)">
                     <ellipse cx="766" cy="526.5" rx="33" ry="32.5" style="fill:rgb(19,113,111);stroke:white;stroke-width:8.52px;stroke-linecap:round;"/>
                 </g>
             </g>

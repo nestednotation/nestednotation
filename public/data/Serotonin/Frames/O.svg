@@ -48,7 +48,7 @@
                 </g>
                 <g id="Child-Rings" serif:id="Child Rings" transform="matrix(-1,0,0,-1,1265.16,1049.67)">
 					<a href="O-TRANSIT-H.svg">
-                    <g id="_8" sound="Mid-C,Mid-Eb" autoplay="false" serif:id="8" transform="matrix(0.250435,0,0,0.250435,774.503,-517.22)">
+                    <g id="_8" sound="Mid-C,Mid-Eb" volume="70,70" autoplay="false" serif:id="8" transform="matrix(0.250435,0,0,0.250435,774.503,-517.22)">
                         <g id="Ring-and-Background" serif:id="Ring and Background" transform="matrix(1,0,0,1,50.3923,-72.3542)">
                             <g id="white-background" serif:id="white background" transform="matrix(-3.84294,0,0,-4.02215,13582.9,30283.5)">
                                 <ellipse cx="3348" cy="7256.93" rx="133" ry="127.074" style="fill:white;"/>
@@ -108,7 +108,7 @@
                     </g>
 					</a>
 					<a href="O-REFOCUS.svg">
-                    <g id="_31" sound="Low-Ab,Mid-C,Mid-Eb,Mid-F" autoplay="false" serif:id="3" transform="matrix(0.250435,0,0,0.250435,-235.006,-252.463)">
+                    <g id="_31" sound="Low-Ab,Mid-C,Mid-Eb" volume="70,70,70" autoplay="false" serif:id="3" transform="matrix(0.250435,0,0,0.250435,-235.006,-252.463)">
                         <g id="Ring-and-Background1" serif:id="Ring and Background" transform="matrix(1,0,0,1,50.3923,-72.3542)">
                             <g id="white-background1" serif:id="white background" transform="matrix(-3.84294,0,0,-4.02215,13582.9,30283.5)">
                                 <ellipse cx="3348" cy="7256.93" rx="133" ry="127.074" style="fill:white;"/>
@@ -177,7 +177,7 @@
                     </g>
 					</a>
 					<a href="O-TRANSIT-C5.svg">
-                    <g id="_02" sound="Low-G,Mid-D,Mid-C,Mid-F" autoplay="false" serif:id="0" transform="matrix(0.250435,0,0,0.250435,303.035,286.599)">
+                    <g id="_02" sound="Low-G,Mid-D,Mid-C,Mid-F" volume="70,70,70,70" autoplay="false" serif:id="0" transform="matrix(0.250435,0,0,0.250435,303.035,286.599)">
                         <g id="Ring-and-Background2" serif:id="Ring and Background" transform="matrix(1,0,0,1,50.3923,-72.3542)">
                             <g id="white-background2" serif:id="white background" transform="matrix(-3.84294,0,0,-4.02215,13582.9,30283.5)">
                                 <ellipse cx="3348" cy="7256.93" rx="133" ry="127.074" style="fill:white;"/>
@@ -1353,6 +1353,7 @@
                     </g>
                 </g>
             </g>
+            <a href="MAP.svg">
             <g id="_5-HT" serif:id="5-HT">
                 <g transform="matrix(1.16128,0,0,1.16128,1454.14,-20.7364)">
                     <g id="map-group" serif:id="map group">
@@ -1389,6 +1390,7 @@
                     </g>
                 </g>
             </g>
+            </a>
         </g>
     </g>
 </svg>

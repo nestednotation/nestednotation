@@ -90,16 +90,16 @@
                         <path d="M768,524.038L768,568" style="fill:none;stroke:black;stroke-width:10.42px;stroke-linecap:round;"/>
                     </g>
                 </g>
-                <g id="_10" sound="Mid-Bb" autoplay="false" serif:id="10" transform="matrix(-1.39762,2.4207,-2.45799,-1.41909,2667.89,-328.094)">
+                <g id="_10" sound="Mid-Bb" volume="70" autoplay="false" serif:id="10" transform="matrix(-1.39762,2.4207,-2.45799,-1.41909,2667.89,-328.094)">
                     <ellipse cx="766" cy="526.5" rx="33" ry="32.5" style="fill:rgb(16,121,135);stroke:white;stroke-width:8.52px;stroke-linecap:round;"/>
                 </g>
-                <g id="_6" sound="Mid-Gb" autoplay="false" serif:id="6" transform="matrix(-1.39762,2.4207,-2.45799,-1.41909,3138.34,490.848)">
+                <g id="_6" sound="Mid-Gb" volume="70" autoplay="false" serif:id="6" transform="matrix(-1.39762,2.4207,-2.45799,-1.41909,3138.34,490.848)">
                     <ellipse cx="766" cy="526.5" rx="33" ry="32.5" style="fill:rgb(16,121,135);stroke:white;stroke-width:8.52px;stroke-linecap:round;"/>
                 </g>
-                <g id="_5" sound="Mid-F" autoplay="false" serif:id="5" transform="matrix(-1.39762,2.4207,-2.45799,-1.41909,3411.9,417.908)">
+                <g id="_5" sound="Mid-F" volume="70" autoplay="false" serif:id="5" transform="matrix(-1.39762,2.4207,-2.45799,-1.41909,3411.9,417.908)">
                     <ellipse cx="766" cy="526.5" rx="33" ry="32.5" style="fill:rgb(16,121,135);stroke:white;stroke-width:8.52px;stroke-linecap:round;"/>
                 </g>
-                <g id="_3" sound="Mid-Eb" autoplay="false" serif:id="3" transform="matrix(-1.39762,2.4207,-2.45799,-1.41909,3685.18,-55.5762)">
+                <g id="_3" sound="Mid-Eb" volume="70" autoplay="false" serif:id="3" transform="matrix(-1.39762,2.4207,-2.45799,-1.41909,3685.18,-55.5762)">
                     <ellipse cx="766" cy="526.5" rx="33" ry="32.5" style="fill:rgb(16,121,135);stroke:white;stroke-width:8.52px;stroke-linecap:round;"/>
                 </g>
             </g>

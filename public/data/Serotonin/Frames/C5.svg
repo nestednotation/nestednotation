@@ -48,7 +48,7 @@
                 </g>
                 <g id="Child-Rings" serif:id="Child Rings" transform="matrix(-1,0,0,-1,1265.16,1049.67)">
 					<a href="C5-TRANSIT-O.svg">
-                    <g id="_7" sound="Low-Ab,Mid-C,Mid-Eb,Mid-F" autoplay="false" serif:id="7" transform="matrix(0.250435,0,0,0.250435,575.567,-714.769)">
+                    <g id="_7" sound="Low-Ab,Mid-C,Mid-Eb,Mid-F" volume="70,70,70,70" autoplay="false" serif:id="7" transform="matrix(0.250435,0,0,0.250435,575.567,-714.769)">
                         <g id="Ring-and-Background" serif:id="Ring and Background" transform="matrix(1,0,0,1,50.3923,-72.3542)">
                             <g id="white-background" serif:id="white background" transform="matrix(-3.84294,0,0,-4.02215,13582.9,30283.5)">
                                 <ellipse cx="3348" cy="7256.93" rx="133" ry="127.074" style="fill:white;"/>
@@ -117,7 +117,7 @@
                     </g>
 					</a>
 					<a href="C5-TRANSIT-C4.svg">
-                    <g id="_51" sound="Low-Bb,Mid-C,Mid-F,Mid-D" autoplay="false" serif:id="5" transform="matrix(0.250435,0,0,0.250435,28.2889,-712.769)">
+                    <g id="_51" sound="Low-Bb,Mid-C,Mid-F,Mid-D" volume="70,70,70,70" autoplay="false" serif:id="5" transform="matrix(0.250435,0,0,0.250435,28.2889,-712.769)">
                         <g id="Ring-and-Background1" serif:id="Ring and Background" transform="matrix(1,0,0,1,50.3923,-72.3542)">
                             <g id="white-background1" serif:id="white background" transform="matrix(-3.84294,0,0,-4.02215,13582.9,30283.5)">
                                 <ellipse cx="3348" cy="7256.93" rx="133" ry="127.074" style="fill:white;"/>
@@ -186,7 +186,7 @@
                     </g>
 					</a>
 					<a href="C5-REFOCUS.svg">
-                    <g id="_21" sound="Low-G,Mid-C,Mid-D,Mid-F" autoplay="false" serif:id="2" transform="matrix(0.250435,0,0,0.250435,-165.444,13.8429)">
+                    <g id="_21" sound="Low-G,Mid-C,Mid-D,Mid-F" volume="70,70,70,70" autoplay="false" serif:id="2" transform="matrix(0.250435,0,0,0.250435,-165.444,13.8429)">
                         <g id="Ring-and-Background2" serif:id="Ring and Background" transform="matrix(1,0,0,1,50.3923,-72.3542)">
                             <g id="white-background2" serif:id="white background" transform="matrix(-3.84294,0,0,-4.02215,13582.9,30283.5)">
                                 <ellipse cx="3348" cy="7256.93" rx="133" ry="127.074" style="fill:white;"/>
@@ -255,7 +255,7 @@
                     </g>
 					</a>
 					<a href="C5-TRANSIT-C6.svg">
-                    <g id="_03" sound="Low-C,Mid-G,Mid-A,Mid-E" autoplay="false" serif:id="0" transform="matrix(0.250435,0,0,0.250435,303.035,286.599)">
+                    <g id="_03" sound="Low-C,Mid-G,Mid-A,Mid-E" volume="70,70,70,70" autoplay="false" serif:id="0" transform="matrix(0.250435,0,0,0.250435,303.035,286.599)">
                         <g id="Ring-and-Background3" serif:id="Ring and Background" transform="matrix(1,0,0,1,50.3923,-72.3542)">
                             <g id="white-background3" serif:id="white background" transform="matrix(-3.84294,0,0,-4.02215,13582.9,30283.5)">
                                 <ellipse cx="3348" cy="7256.93" rx="133" ry="127.074" style="fill:white;"/>
@@ -1942,6 +1942,7 @@
                     </g>
                 </g>
             </g>
+            <a href="MAP.svg">
             <g id="_5-HT" serif:id="5-HT">
                 <g transform="matrix(1.16128,0,0,1.16128,1454.14,-20.7364)">
                     <g id="map-group" serif:id="map group">
@@ -1978,10 +1979,11 @@
                     </g>
                 </g>
             </g>
-            <g id="C5-bandsounder" sound="C5 phrase bandsounder" serif:id="C5 bandsounder" transform="matrix(1.98091,0,0,2.22642,-39239,-39726.6)">
+            </a>
+            <g id="C5-bandsounder" sound="C5 phrase bandsounder" autoplay="false" serif:id="C5 bandsounder" transform="matrix(1.98091,0,0,2.22642,-39239,-39726.6)">
                 <path d="M20142.7,18746.7C20142.7,18736.7 20153.2,18738 20153.2,18738L20769.4,18738C20785.2,18738 20798,18749.4 20798,18763.4L20798,19030.6C20798,19044.6 20785.2,19056 20769.4,19056L19883.6,19056C19867.8,19056 19855,19044.6 19855,19030.6L19855,18831.7C19855,18831.7 19854.5,18826.5 19861.3,18826.5C19862.1,18826.5 20137.1,18826.5 20137.1,18826.5C20137.1,18826.5 20142.7,18826.5 20142.7,18821.4C20142.7,18820.7 20142.7,18747.4 20142.7,18746.7Z" style="fill:rgb(76,70,125);fill-opacity:0.08;stroke:black;stroke-opacity:0.08;stroke-width:0.99px;stroke-linecap:round;"/>
             </g>
-            <g id="C5-intro-bandsounder" sound="C5 intro bandsounder" autoplay="false" serif:id="C5 intro bandsounder" transform="matrix(0.584261,0,0,0.560168,-11509.5,-8504.57)">
+            <g id="C5-intro-bandsounder" sound="C5 intro bandsounder" serif:id="C5 intro bandsounder" transform="matrix(0.584261,0,0,0.560168,-11509.5,-8504.57)">
                 <path d="M20416.3,18717.6C20416.3,18717.6 20416.3,18738.2 20438.1,18738C20441.2,18738 20447.5,18738 20447.5,18738L20773.6,18738C20787.1,18738 20798,18749.4 20798,18763.4L20798,19030.6C20798,19044.6 20787.1,19056 20773.6,19056L19879.4,19056C19865.9,19056 19855,19044.6 19855,19030.6L19855,18763.4C19855,18749.4 19865.9,18738 19879.4,18738L20050,18738C20050,18738 20054.2,18737.8 20056.2,18738C20074,18740 20072.3,18723 20072.3,18723L20072.3,18258.2C20072.3,18242.3 20084.6,18229.5 20099.8,18229.5L20388.8,18229.5C20404,18229.5 20416.3,18242.3 20416.3,18258.2L20416.3,18717.6Z" style="fill:rgb(76,70,125);fill-opacity:0.08;stroke:black;stroke-opacity:0.08;stroke-width:3.64px;stroke-linecap:round;"/>
             </g>
         </g>
